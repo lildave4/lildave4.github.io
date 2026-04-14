@@ -1,0 +1,33 @@
+body {
+  background-color: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+
+h1 {
+  color: #38bdf8;
+}
+
+.section1 {
+  padding: 20px;
+  background-color: #1e293b;
+  margin: 10px;
+}
+
+.section2 {
+  padding: 20px;
+  background-color: #0b3d91;
+  margin: 10px;
+}
+
+.section3 {
+  padding: 20px;
+  background-color: #111827;
+  margin: 10px;
+}
+
+.section4 {
+  padding: 20px;
+  background-color: #1f2937;
+  margin: 10px;
+}
